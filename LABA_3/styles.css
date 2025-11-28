@@ -1,0 +1,126 @@
+ /* Основные цвета */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --accent-color: #dc3545;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --success-color: #198754;
+    --warning-color: #ffc107;
+}
+/* Кастомные стили для карточек */
+.card {
+    border-radius: 0.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+    /* Стили для выделенных разделов */
+.section-highlighted {
+    background-color: rgba(13, 110, 253, 0.1) !important;
+    transition: background-color 0.3s ease;
+}
+    /* Стили для выделенных столбцов таблицы */
+.column-highlighted {
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+    transition: box-shadow 0.3s ease;
+}
+    /* Стили для формы */
+.form-field-highlight-red {
+    background-color: rgba(220, 53, 69, 0.2) !important;
+    transition: background-color 1s ease;
+}
+.form-field-highlight-green {
+    background-color: rgba(25, 135, 84, 0.2) !important;
+    transition: background-color 1s ease;
+}
+
+.form-field-highlight-blue {
+    background-color: rgba(13, 110, 253, 0.2) !important;
+    transition: background-color 1s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Стили для навигации */
+.navbar {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.nav-link {
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Стили для таблицы */
+.table th {
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+}
+
+.table th:hover {
+    background-color: rgba(13, 110, 253, 0.1);
+}
+
+/* Модальное окно */
+.modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Адаптивные правки */
+@media (max-width: 768px) {
+    .navbar-brand span {
+        font-size: 1.25rem !important;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+}
+/* Стили для выделенных разделов */
+.section-highlighted {
+    background-color: rgba(13, 110, 253, 0.1) !important;
+    transition: background-color 0.3s ease;
+}
+
+/* Стили для выделенных столбцов таблицы */
+.column-highlighted {
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.5) !important;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Стили для формы */
+.form-field-highlight-red {
+    background-color: rgba(220, 53, 69, 0.2) !important;
+    transition: background-color 1s ease;
+}
+
+.form-field-highlight-green {
+    background-color: rgba(25, 135, 84, 0.2) !important;
+    transition: background-color 1s ease;
+}
+
+.form-field-highlight-blue {
+    background-color: rgba(13, 110, 253, 0.2) !important;
+    transition: background-color 1s ease;
+}
+
+/* Стили для таблицы */
+.table th {
+    cursor: pointer;
+    user-select: none;
+}
+
+.table th:hover {
+    background-color: rgba(13, 110, 253, 0.1);
+}
